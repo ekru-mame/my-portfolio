@@ -1,25 +1,57 @@
 
+/* ==============================
+   1. MOBILE NAVIGATION
+============================== */
+
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
-// Mobile navigation
-menuBtn.addEventListener("click", function () {
-    navLinks.classList.toggle("open");
+if (menuBtn && navLinks) {
 
-    const isOpen = navLinks.classList.contains("open");
-    menuBtn.textContent = isOpen ? "✕" : "☰";
-    menuBtn.setAttribute("aria-expanded", isOpen);
-});
+    menuBtn.addEventListener("click", function () {
 
-// Close menu after selecting a link
-document.querySelectorAll(".nav-links a").forEach(function (link) {
-    link.addEventListener("click", function () {
-        navLinks.classList.remove("open");
-        menuBtn.textContent = "☰";
-        menuBtn.setAttribute("aria-expanded", "false");
+        navLinks.classList.toggle("active");
+
+        const menuIsOpen = navLinks.classList.contains("active");
+
+        menuBtn.textContent = menuIsOpen ? "×" : "☰";
+
+        menuBtn.setAttribute(
+            "aria-expanded",
+            menuIsOpen ? "true" : "false"
+        );
+
     });
-});
 
-// Automatically update copyright year
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+    // Close menu when a navigation link is selected
+
+    const navigationItems = navLinks.querySelectorAll("a");
+
+    navigationItems.forEach(function (item) {
+
+        item.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+
+            menuBtn.textContent = "☰";
+
+            menuBtn.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+}
+
+/* ==============================
+   2. AUTOMATIC FOOTER YEAR
+============================== */
+
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+
+    yearElement.textContent = new Date().getFullYear();
+
+}
+
