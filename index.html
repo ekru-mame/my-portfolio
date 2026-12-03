@@ -4,23 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Ekram Mehamed - Software Engineering Student Portfolio">
-
+    <meta name="description" content="Ekram Mehamed - Software Engineering student portfolio">
     <title>Ekram Mehamed | Personal Portfolio</title>
 
+    <!-- CSS connection -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ================= NAVIGATION ================= -->
-
+    <!-- NAVIGATION -->
     <header>
-        <nav class="navbar">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Ekram<span>.</span></a>
 
-            <a href="#home" class="logo">
-                EKRAM<span>.</span>
-            </a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
@@ -31,489 +31,328 @@
                 <li><a href="#certificates">Certificates</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
-            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
-                ☰
-            </button>
-
         </nav>
     </header>
 
+    <main>
 
-    <!-- ================= HERO SECTION ================= -->
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-    <section class="hero" id="home">
+                <h1>Hello, I'm <span>Ekram Mehamed</span></h1>
 
-        <div class="hero-content">
-
-            <p class="subtitle">HELLO, I'M</p>
-
-            <h1>
-                Ekram <span>Mehamed</span>
-            </h1>
-
-            <h2>Software Engineering Student</h2>
-
-            <p>
-                I am passionate about programming, web development,
-                technology, and solving real-world problems through
-                creative digital solutions.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary-btn">
-                    View My Projects
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="hero-image">
-
-            <div class="image-placeholder">
-                EM
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT SECTION ================= -->
-
-    <section class="section" id="about">
-
-        <div class="section-title">
-
-            <p>GET TO KNOW ME</p>
-
-            <h2>
-                About <span>Me</span>
-            </h2>
-
-        </div>
-
-
-        <div class="about-content">
-
-            <p>
-                I am a Software Engineering student at Arba Minch
-                University, Ethiopia. I enjoy understanding how
-                technology works and transforming ideas into
-                practical digital solutions.
-            </p>
-
-            <p>
-                I am developing my skills in programming,
-                frontend development, databases, and software
-                engineering fundamentals.
-            </p>
-
-            <p>
-                My long-term interests include Artificial
-                Intelligence and Machine Learning. I believe
-                in continuous learning, collaboration, and
-                solving problems through technology.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS SECTION ================= -->
-
-    <section class="section skills-section" id="skills">
-
-        <div class="section-title">
-
-            <p>MY TECHNICAL KNOWLEDGE</p>
-
-            <h2>
-                My <span>Skills</span>
-            </h2>
-
-        </div>
-
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <h3>HTML</h3>
-                <p>Web page structure</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>CSS</h3>
-                <p>Web design and styling</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>JavaScript</h3>
-                <p>Interactive web development</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>C++</h3>
-                <p>Programming fundamentals</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Java</h3>
-                <p>Object-oriented programming</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Database Fundamentals</h3>
-                <p>Database concepts and management</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Networking</h3>
-                <p>Computer networking fundamentals</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= MAIN PROJECTS ================= -->
-
-    <section class="section" id="projects">
-
-        <div class="section-title">
-
-            <p>MY PRACTICAL WORK</p>
-
-            <h2>
-                My <span>Projects</span>
-            </h2>
-
-            <p>
-                Projects I have built or am currently developing.
-            </p>
-
-        </div>
-
-
-        <div class="projects-container">
-
-
-            <!-- PROJECT 1: ATO DANIEL CAFE -->
-
-            <div class="project-card">
-
-                <h3>Ato Daniel Cafe Website</h3>
+                <h2>Software Engineering Student</h2>
 
                 <p>
-                    A website developed collaboratively with
-                    friends to give a local cafe a digital presence.
-                    The experience taught me the importance of
-                    teamwork and building solutions for real users.
+                    I am passionate about programming, web development,
+                    technology, and solving real-world problems through
+                    creative and practical solutions.
                 </p>
 
-                <span>Team Project | HTML, CSS, JavaScript</span>
-
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Explore My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
             </div>
+        </section>
 
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section-title">About <span>Me</span></h2>
 
-            <!-- PROJECT 2: FOOD DELIVERY -->
+                <div class="about-content">
+                    <p>
+                        My name is Ekram Mehamed. I am a Software Engineering
+                        student at Arba Minch University, Ethiopia.
+                        I am interested in programming, web development,
+                        databases, and emerging technologies.
+                    </p>
 
-            <div class="project-card">
+                    <p>
+                        I enjoy learning new technologies, working on
+                        practical projects, collaborating with others,
+                        and improving my problem-solving skills.
+                        I am also interested in exploring Artificial
+                        Intelligence and Machine Learning.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-                <h3>Food Delivery Website</h3>
+        <!-- SKILLS -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section-title">My <span>Skills</span></h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Web Structure</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Web Styling</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Web Interactivity</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>C++</h3>
+                        <p>Programming</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Java</h3>
+                        <p>Programming</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Networking</h3>
+                        <p>Computer Networks</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Database</h3>
+                        <p>Database Fundamentals</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section-title">My <span>Projects</span></h2>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-number">01</div>
+                        <h3>Ato Daniel Cafe Website</h3>
+                        <span class="status completed">Team Project</span>
+                        <p>
+                            A website project developed with friends to
+                            present a local cafe and its information
+                            through a simple web experience.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">02</div>
+                        <h3>Food Delivery Website</h3>
+                        <span class="status">Project</span>
+                        <p>
+                            A web development project focused on presenting
+                            food delivery services through a website.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">03</div>
+                        <h3>Al-Baik Chicken Website</h3>
+                        <span class="status progress">In Progress</span>
+                        <p>
+                            A restaurant website project designed to
+                            present food items and provide customers
+                            with a convenient online experience.
+                        </p>
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">04</div>
+                        <h3>LoyalBrand Shoe Store</h3>
+                        <span class="status progress">In Progress</span>
+                        <p>
+                            An online shoe store project planned to display
+                            products, categories, prices, and available
+                            sizes for customers.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FUTURE PROJECTS -->
+        <section class="future-projects section" id="future-projects">
+            <div class="container">
+                <h2 class="section-title">Future <span>Projects</span></h2>
+
+                <p class="section-intro">
+                    These are ideas I plan to explore and develop
+                    as I continue improving my technical skills.
+                </p>
+
+                <div class="projects-grid">
+
+                    <article class="project-card future-card">
+                        <div class="project-number">01</div>
+                        <h3>Smart Learning Management System</h3>
+                        <span class="status planned">Planned</span>
+                        <p>
+                            A learning platform idea to help students
+                            access educational materials and organize
+                            their learning activities.
+                        </p>
+                    </article>
+
+                    <article class="project-card future-card">
+                        <div class="project-number">02</div>
+                        <h3>Personal Finance Tracker</h3>
+                        <span class="status planned">Planned</span>
+                        <p>
+                            A personal finance application idea for
+                            tracking income, expenses, and budgets.
+                        </p>
+                    </article>
+
+                    <article class="project-card future-card">
+                        <div class="project-number">03</div>
+                        <h3>Ethiopian Farmers Marketplace</h3>
+                        <span class="status planned">Planned</span>
+                        <p>
+                            A digital marketplace idea to connect
+                            farmers with customers and make agricultural
+                            products easier to discover.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES -->
+        <section class="certificates section" id="certificates">
+            <div class="container">
+                <h2 class="section-title">My <span>Certificates</span></h2>
+
+                <p class="section-intro">
+                    Certificates from my online learning and technical
+                    training.
+                </p>
+
+                <div class="certificates-grid">
+
+                    <article class="certificate-card">
+                        <img src="images/programming-fundamentals.jpg" alt="Programming Fundamentals certificate">
+                        <div class="certificate-info">
+                            <h3>Programming Fundamentals</h3>
+                            <p>Udacity | 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <img src="images/ai-fundamentals.jpg" alt="AI Fundamentals certificate">
+                        <div class="certificate-info">
+                            <h3>AI Fundamentals</h3>
+                            <p>Udacity | 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <img src="images/data-analysis.jpg" alt="Data Analysis Fundamentals certificate">
+                        <div class="certificate-info">
+                            <h3>Data Analysis Fundamentals</h3>
+                            <p>Udacity | 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <img src="images/android-developer.jpg" alt="Android Developer Fundamentals certificate">
+                        <div class="certificate-info">
+                            <h3>Android Developer Fundamentals</h3>
+                            <p>Udacity | 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <img src="images/generative-ai.jpg" alt="Generative AI for Beginners certificate">
+                        <div class="certificate-info">
+                            <h3>Generative AI for Beginners</h3>
+                            <p>Simplilearn | 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <img src="images/introduction-ai.jpg" alt="Introduction to AI certificate">
+                        <div class="certificate-info">
+                            <h3>Introduction to AI</h3>
+                            <p>Simplilearn | 2026</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITIES -->
+        <section class="activities section" id="activities">
+            <div class="container">
+                <h2 class="section-title">Activities & <span>Interests</span></h2>
+
+                <div class="activities-content">
+                    <p>
+                        Beyond my academic studies, I value teamwork,
+                        peer learning, student activities, and community
+                        participation. I enjoy sharing knowledge,
+                        learning from others, and contributing to
+                        positive activities.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Get In <span>Touch</span></h2>
 
                 <p>
-                    A web project focused on displaying food items
-                    and exploring a convenient online ordering
-                    experience for customers.
+                    Thank you for visiting my portfolio.
+                    Feel free to connect with me.
                 </p>
 
-                <span>Project Work | HTML, CSS, JavaScript</span>
-
+                <div class="contact-links">
+                    <!-- Replace these with your real links -->
+                    <a href="mailto:YOUR-EMAIL@example.com">Email</a>
+                    <a href="https://github.com/ekru-mame" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/YOUR-PROFILE/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </div>
             </div>
+        </section>
 
+    </main>
 
-            <!-- PROJECT 3: AL-BAIK CHICKEN -->
-
-            <div class="project-card">
-
-                <h3>Al-Baik Chicken Website</h3>
-
-                <p>
-                    A restaurant website project focused on
-                    presenting food menus, restaurant information,
-                    and a modern customer experience.
-                    The project is being developed as a full-stack
-                    application.
-                </p>
-
-                <span>In Progress | React, Node.js, PostgreSQL</span>
-
-            </div>
-
-
-            <!-- PROJECT 4: LOYALBRAND -->
-
-            <div class="project-card">
-
-                <h3>LoyalBrand Shoe Store</h3>
-
-                <p>
-                    An online shoe store project designed to
-                    display footwear collections for men and women.
-                    It focuses on product images, prices, sizes,
-                    categories, and a convenient shopping experience.
-                </p>
-
-                <span>In Progress | HTML, CSS, JavaScript</span>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FUTURE PROJECTS ================= -->
-
-    <section class="section skills-section" id="future-projects">
-
-        <div class="section-title">
-
-            <p>MY FUTURE GOALS</p>
-
-            <h2>
-                Future <span>Projects</span>
-            </h2>
-
-            <p>
-                Ideas I hope to develop into practical
-                technology solutions.
-            </p>
-
-        </div>
-
-
-        <div class="projects-container">
-
-
-            <!-- FUTURE PROJECT 1 -->
-
-            <div class="project-card">
-
-                <h3>Smart Learning Management System</h3>
-
-                <p>
-                    A learning platform where students can access
-                    educational materials, manage courses,
-                    and track their academic progress.
-                </p>
-
-                <span>Planned | HTML, CSS, JavaScript</span>
-
-            </div>
-
-
-            <!-- FUTURE PROJECT 2 -->
-
-            <div class="project-card">
-
-                <h3>Personal Finance Tracker</h3>
-
-                <p>
-                    A web application for recording expenses,
-                    managing budgets, and visualizing personal
-                    financial activities.
-                </p>
-
-                <span>Planned | HTML, CSS, JavaScript</span>
-
-            </div>
-
-
-            <!-- FUTURE PROJECT 3 -->
-
-            <div class="project-card">
-
-                <h3>Ethiopian Farmers Marketplace</h3>
-
-                <p>
-                    A platform concept connecting farmers with
-                    buyers, allowing users to explore agricultural
-                    products and market prices.
-                </p>
-
-                <span>Planned | HTML, CSS, JavaScript</span>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CERTIFICATES ================= -->
-
-    <section class="section" id="certificates">
-
-        <div class="section-title">
-
-            <p>CONTINUOUS LEARNING</p>
-
-            <h2>
-                My <span>Certificates</span>
-            </h2>
-
-        </div>
-
-
-        <div class="projects-container">
-
-
-            <div class="project-card">
-                <h3>Programming Fundamentals</h3>
-                <p>Udacity - February 2026</p>
-            </div>
-
-            <div class="project-card">
-                <h3>AI Fundamentals</h3>
-                <p>Udacity - February 2026</p>
-            </div>
-
-            <div class="project-card">
-                <h3>Data Analysis Fundamentals</h3>
-                <p>Udacity - February 2026</p>
-            </div>
-
-            <div class="project-card">
-                <h3>Android Developer Fundamentals</h3>
-                <p>Udacity - February 2026</p>
-            </div>
-
-            <div class="project-card">
-                <h3>Generative AI for Beginners</h3>
-                <p>Simplilearn SkillUp - February 2026</p>
-            </div>
-
-            <div class="project-card">
-                <h3>Introduction to AI</h3>
-                <p>Simplilearn SkillUp - February 2026</p>
-            </div>
-
-
-        </div>
-
-    </section>
-
-    <!-- ================= ACTIVITIES ================= -->
-
-    <section class="section skills-section" id="activities">
-
-        <div class="section-title">
-
-            <p>BEYOND THE CLASSROOM</p>
-
-            <h2>
-                Activities & <span>Leadership</span>
-            </h2>
-
-        </div>
-
-
-        <div class="about-content">
-
-            <p>
-                Alongside my academic journey, I participate
-                in student activities, peer learning, and
-                community-oriented initiatives.
-            </p>
-
-            <p>
-                These experiences help me develop communication,
-                teamwork, leadership, and responsibility.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT SECTION ================= -->
-
-    <section class="section contact-section" id="contact">
-
-        <div class="section-title">
-
-            <p>LET'S CONNECT</p>
-
-            <h2>
-                Contact <span>Me</span>
-            </h2>
-
-        </div>
-
-
-        <p>
-            I am open to learning opportunities, collaboration,
-            and conversations about technology and software
-            development.
-        </p>
-
-
-        <div class="hero-buttons">
-
-            <a href="mailto:YOUR_EMAIL@example.com" class="btn primary-btn">
-
-                Send Me an Email
-
-            </a>
-
-            <a href="https://github.com/YOUR_GITHUB" class="btn secondary-btn" target="_blank"
-                rel="noopener noreferrer">
-
-                GitHub
-
-            </a>
-
-            <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" class="btn secondary-btn" target="_blank"
-                rel="noopener noreferrer">
-
-                LinkedIn
-
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-
+    <!-- FOOTER -->
     <footer>
-
-        <p>
-            © <span id="year"></span>
-            Ekram Mehamed. All Rights Reserved.
-        </p>
-
-        <p>
-            Built with HTML, CSS and JavaScript.
-        </p>
-
+        <p>&copy; <span id="year"></span> Ekram Mehamed. All rights reserved.</p>
     </footer>
 
-
+    <!-- JavaScript connection -->
+    <script src="script.js"></script>
 </body>
 
 </html>
