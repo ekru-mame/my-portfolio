@@ -1,6 +1,7 @@
-/* =========================
-   1. GENERAL SETTINGS
-========================= */
+/* ==============================
+   1. RESET AND GENERAL SETTINGS
+============================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,19 +11,24 @@
 
 :root {
     --background: #080b18;
-    --secondary: #11162a;
-    --card: #151b33;
+    --secondary: #10162b;
+    --card: #151d36;
     --primary: #8b5cf6;
-    --primary-light: #a78bfa;
-    --text: #ffffff;
-    --muted: #b8bfd3;
+    --light-purple: #b69aff;
+    --white: #ffffff;
+    --muted: #b8c0d4;
+    --border: rgba(255, 255, 255, 0.09);
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background: var(--background);
-    color: var(--text);
+    color: var(--white);
     line-height: 1.7;
+}
+
+html {
+    scroll-padding-top: 85px;
 }
 
 a {
@@ -37,63 +43,74 @@ ul {
 .container {
     width: 90%;
     max-width: 1150px;
-    margin: auto;
+    margin: 0 auto;
 }
 
-section {
+.section {
     padding: 90px 0;
 }
 
 .section-title {
+    font-size: 2.3rem;
     text-align: center;
-    font-size: 2.2rem;
-    margin-bottom: 45px;
+    margin-bottom: 35px;
 }
 
 .section-title span {
-    color: var(--primary-light);
+    color: var(--light-purple);
 }
 
-/* =========================
+.section-intro {
+    text-align: center;
+    color: var(--muted);
+    max-width: 650px;
+    margin: -15px auto 40px;
+}
+
+/* ==============================
    2. NAVIGATION
-========================= */
+============================== */
 
 header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(8, 11, 24, 0.95);
+    background: rgba(8, 11, 24, 0.96);
     backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid var(--border);
 }
 
 .navbar {
     min-height: 75px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
 .logo {
-    font-size: 1.5rem;
+    color: var(--white);
+    font-size: 1.7rem;
     font-weight: bold;
-    color: var(--primary-light);
+}
+
+.logo span {
+    color: var(--primary);
 }
 
 .nav-links {
     display: flex;
-    gap: 25px;
     align-items: center;
+    gap: 22px;
 }
 
 .nav-links a {
     color: var(--muted);
-    font-size: 0.95rem;
-    transition: 0.3s;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: var(--primary-light);
+    color: var(--light-purple);
 }
 
 .menu-btn {
@@ -105,42 +122,53 @@ header {
     cursor: pointer;
 }
 
-/* =========================
+/* ==============================
    3. HERO SECTION
-========================= */
+============================== */
 
 .hero {
     min-height: 85vh;
     display: flex;
     align-items: center;
     background:
-        radial-gradient(circle at 80% 30%, #30205d 0%, transparent 35%),
-        linear-gradient(135deg, #080b18, #11162a);
+        radial-gradient(circle at 80% 30%,
+            rgba(110, 65, 200, 0.3),
+            transparent 35%),
+        linear-gradient(135deg, #080b18, #14102b);
 }
 
 .hero-content {
-    max-width: 750px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.welcome {
+    color: var(--light-purple);
+    font-size: 0.85rem;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
     line-height: 1.2;
     margin-bottom: 15px;
 }
 
 .hero h1 span {
-    color: var(--primary-light);
+    color: var(--light-purple);
 }
 
 .hero h2 {
-    font-size: 1.5rem;
     color: var(--muted);
+    font-size: 1.5rem;
     margin-bottom: 20px;
 }
 
-.hero p {
-    color: var(--muted);
+.hero-content>p:not(.welcome) {
     max-width: 650px;
+    color: var(--muted);
     margin-bottom: 30px;
 }
 
@@ -153,12 +181,12 @@ header {
 .btn {
     display: inline-block;
     padding: 12px 25px;
+    border: 1px solid var(--primary);
     border-radius: 8px;
     background: var(--primary);
     color: white;
     font-weight: bold;
-    transition: 0.3s;
-    border: 1px solid var(--primary);
+    transition: 0.3s ease;
 }
 
 .btn:hover {
@@ -168,7 +196,7 @@ header {
 
 .btn-outline {
     background: transparent;
-    color: var(--primary-light);
+    color: var(--light-purple);
 }
 
 .btn-outline:hover {
@@ -176,9 +204,9 @@ header {
     color: white;
 }
 
-/* =========================
+/* ==============================
    4. ABOUT SECTION
-========================= */
+============================== */
 
 .about {
     background: var(--secondary);
@@ -193,25 +221,26 @@ header {
 .about-content p {
     color: var(--muted);
     font-size: 1.05rem;
+    margin-bottom: 18px;
 }
 
-/* =========================
+/* ==============================
    5. SKILLS SECTION
-========================= */
+============================== */
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
     gap: 20px;
 }
 
 .skill-card {
     background: var(--card);
-    padding: 25px 15px;
+    border: 1px solid var(--border);
+    padding: 28px 15px;
     text-align: center;
-    border: 1px solid rgba(255, 255, 255, 0.07);
     border-radius: 12px;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .skill-card:hover {
@@ -220,12 +249,18 @@ header {
 }
 
 .skill-card h3 {
-    color: var(--primary-light);
+    color: var(--light-purple);
+    margin-bottom: 5px;
 }
 
-/* =========================
+.skill-card p {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* ==============================
    6. PROJECTS SECTION
-========================= */
+============================== */
 
 .projects {
     background: var(--secondary);
@@ -238,102 +273,180 @@ header {
 }
 
 .project-card {
+    position: relative;
     background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px;
     border-radius: 14px;
-    padding: 25px;
-    border: 1px solid rgba(255, 255, 255, 0.07);
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .project-card:hover {
     transform: translateY(-7px);
     border-color: var(--primary);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.project-number {
+    color: var(--primary);
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 12px;
 }
 
 .project-card h3 {
-    color: var(--primary-light);
-    margin-bottom: 12px;
+    color: var(--light-purple);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
 }
 
 .project-card p {
     color: var(--muted);
-    margin-bottom: 15px;
+    font-size: 0.93rem;
+    margin: 14px 0;
 }
 
-.project-card span {
+.status {
     display: inline-block;
+    font-size: 0.75rem;
+    padding: 5px 10px;
+    border-radius: 20px;
     background: rgba(139, 92, 246, 0.15);
-    color: var(--primary-light);
+    color: var(--light-purple);
+}
+
+.status.completed {
+    background: rgba(34, 197, 94, 0.12);
+    color: #86efac;
+}
+
+.status.progress {
+    background: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+}
+
+.status.planned {
+    background: rgba(59, 130, 246, 0.12);
+    color: #93c5fd;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 18px;
+}
+
+.tags span {
+    font-size: 0.75rem;
     padding: 5px 10px;
     border-radius: 5px;
-    font-size: 0.8rem;
-    margin: 4px 3px 0 0;
+    background: rgba(139, 92, 246, 0.15);
+    color: var(--light-purple);
 }
 
-/* =========================
+/* ==============================
    7. FUTURE PROJECTS
-========================= */
+============================== */
 
 .future-projects {
     background: var(--background);
 }
 
-/* =========================
-   8. CERTIFICATES
-========================= */
+.future-card {
+    border-top: 3px solid var(--primary);
+}
+
+/* ==============================
+   8. CERTIFICATE GALLERY
+============================== */
 
 .certificates {
     background: var(--secondary);
 }
 
-.certificate-list {
-    max-width: 800px;
-    margin: auto;
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
 }
 
-.certificate-list li {
+.certificate-card {
+    overflow: hidden;
     background: var(--card);
-    margin-bottom: 15px;
-    padding: 18px 22px;
-    border-left: 4px solid var(--primary);
-    border-radius: 7px;
-    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s ease;
 }
 
-/* =========================
+.certificate-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.certificate-card img {
+    width: 100%;
+    height: 210px;
+    display: block;
+    object-fit: contain;
+    background: white;
+    padding: 8px;
+}
+
+.certificate-info {
+    padding: 18px;
+}
+
+.certificate-info h3 {
+    color: var(--light-purple);
+    font-size: 1.05rem;
+    margin-bottom: 7px;
+}
+
+.certificate-info p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* ==============================
    9. ACTIVITIES
-========================= */
+============================== */
 
 .activities-content {
     max-width: 800px;
     margin: auto;
     text-align: center;
-    color: var(--muted);
 }
 
-/* =========================
+.activities-content p {
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+/* ==============================
    10. CONTACT
-========================= */
+============================== */
 
 .contact {
     background: var(--secondary);
     text-align: center;
 }
 
-.contact p {
+.contact>.container>p {
     color: var(--muted);
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 .contact-links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 25px;
 }
 
 .contact-links a {
-    color: var(--primary-light);
+    color: var(--light-purple);
+    font-weight: bold;
     transition: 0.3s;
 }
 
@@ -341,23 +454,23 @@ header {
     color: white;
 }
 
-/* =========================
+/* ==============================
    11. FOOTER
-========================= */
+============================== */
 
 footer {
-    padding: 25px;
-    text-align: center;
     background: #050711;
+    padding: 25px 15px;
+    text-align: center;
     color: var(--muted);
     font-size: 0.9rem;
 }
 
-/* =========================
+/* ==============================
    12. RESPONSIVE DESIGN
-========================= */
+============================== */
 
-@media (max-width: 850px) {
+@media (max-width: 900px) {
     .menu-btn {
         display: block;
     }
@@ -368,37 +481,46 @@ footer {
         top: 75px;
         left: 0;
         width: 100%;
-        background: #11162a;
         padding: 25px;
+        background: #11162a;
+        border-bottom: 1px solid var(--border);
         flex-direction: column;
-        gap: 20px;
-        align-items: center;
+        gap: 18px;
     }
 
     .nav-links.active {
         display: flex;
+    }
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-title {
+        font-size: 1.9rem;
     }
 
     .hero {
         min-height: 75vh;
     }
 
-    section {
-        padding: 65px 0;
-    }
-}
-
-@media (max-width: 480px) {
     .hero h2 {
         font-size: 1.2rem;
-    }
-
-    .section-title {
-        font-size: 1.8rem;
     }
 
     .hero-buttons {
         flex-direction: column;
         align-items: flex-start;
+    }
+
+    .btn {
+        text-align: center;
+    }
+
+    .projects-grid,
+    .certificates-grid {
+        grid-template-columns: 1fr;
     }
 }
