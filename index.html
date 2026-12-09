@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Ekram Mehamed - Software Engineering student portfolio">
     <title>Ekram Mehamed | Personal Portfolio</title>
-
     <!-- CSS connection -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -63,21 +62,27 @@
             <div class="container">
                 <h2 class="section-title">About <span>Me</span></h2>
 
-                <div class="about-content">
-                    <p>
-                        My name is Ekram Mehamed. I am a Software Engineering
+                <div class="about-layout">
+                    <div class="about-photo">
+                        <img src="profile-photo.jpg" alt="Ekram Mehamed" loading="lazy" onload="this.nextElementSibling.hidden = true" onerror="this.hidden = true">
+                        <span class="about-photo-placeholder">Add your profile photo here: profile-photo.jpg</span>
+                    </div>
+                    <div class="about-content">
+                            <p>
+                            My name is Ekram Mehamed. I am a Software Engineering
                         student at Arba Minch University, Ethiopia.
                         I am interested in programming, web development,
                         databases, and emerging technologies.
-                    </p>
+                        </p>
 
-                    <p>
+                        <p>
                         I enjoy learning new technologies, working on
                         practical projects, collaborating with others,
                         and improving my problem-solving skills.
                         I am also interested in exploring Artificial
                         Intelligence and Machine Learning.
-                    </p>
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -256,17 +261,15 @@
                 <div class="certificates-grid">
 
                     <article class="certificate-card">
-
                         <img src="Screenshot 2026-11-07 081807.png" alt="Programming Fundamentals certificate">
-                    </article>
-                    <div class="certificate-info">
-                        <h3>Programming Fundamentals</h3>
-                        <p>Udacity | 2026</p>
-                    </div>
+                        <div class="certificate-info">
+                            <h3>Programming Fundamentals</h3>
+                            <p>Udacity | 2026</p>
+                        </div>
                     </article>
 
                     <article class="certificate-card">
-                        <img src="ai.png" alt="AI Fundamentals certificate">
+                        <img src="ai.udacity.jpg.png" alt="AI Fundamentals certificate">
                         <div class="certificate-info">
                             <h3>AI Fundamentals</h3>
                             <p>Udacity | 2026</p>
@@ -298,7 +301,7 @@
                     </article>
 
                     <article class="certificate-card">
-                        <img src="images/introduction-ai.jpg" alt="Introduction to AI certificate">
+                        <img src="ai.udacity.jpg.png" alt="Introduction to AI certificate">
                         <div class="certificate-info">
                             <h3>Introduction to AI</h3>
                             <p>Simplilearn | 2026</p>
@@ -321,8 +324,8 @@
                         participation. I enjoy sharing knowledge,
                         learning from others, and contributing to
                         positive activities.
-                    </p>
-                </div>
+                        </p>
+                    </div>
             </div>
         </section>
 

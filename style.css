@@ -130,11 +130,7 @@ header {
     min-height: 85vh;
     display: flex;
     align-items: center;
-    background:
-        radial-gradient(circle at 80% 30%,
-            rgba(110, 65, 200, 0.3),
-            transparent 35%),
-        linear-gradient(135deg, #080b18, #14102b);
+    background: linear-gradient(90deg, rgba(8, 11, 24, 0.94) 0%, rgba(8, 11, 24, 0.78) 55%, rgba(8, 11, 24, 0.62) 100%), url() center / cover no-repeat, linear-gradient(135deg, #080b18, #14102b);
 }
 
 .hero-content {
@@ -212,10 +208,44 @@ header {
     background: var(--secondary);
 }
 
-.about-content {
-    max-width: 850px;
-    margin: auto;
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.4fr);
+    align-items: center;
+    gap: 48px;
+}
+
+.about-photo {
+    position: relative;
+    min-height: 300px;
+    overflow: hidden;
+    border: 1px dashed rgba(182, 154, 255, 0.45);
+    border-radius: 16px;
+    background: var(--card);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+.about-photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+.about-photo-placeholder {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    color: var(--muted);
     text-align: center;
+}
+
+.about-content {
+    text-align: left;
 }
 
 .about-content p {
@@ -367,21 +397,26 @@ header {
 
 .certificates-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
     gap: 25px;
 }
 
 .certificate-card {
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 12px;
     transition: 0.3s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
 }
 
 .certificate-card:hover {
     transform: translateY(-6px);
     border-color: var(--primary);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.24);
 }
 
 .certificate-card img {
@@ -394,6 +429,7 @@ header {
 }
 
 .certificate-info {
+    flex: 1;
     padding: 18px;
 }
 
@@ -471,6 +507,14 @@ footer {
 ============================== */
 
 @media (max-width: 900px) {
+    .certificates-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-layout {
+        gap: 30px;
+    }
+
     .menu-btn {
         display: block;
     }
@@ -494,6 +538,22 @@ footer {
 }
 
 @media (max-width: 600px) {
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .about-photo {
+        min-height: 280px;
+        max-width: 420px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
     .section {
         padding: 65px 0;
     }
